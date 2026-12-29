@@ -16,3 +16,6 @@ Ao iniciar, lê as entradas Run do usuário e da máquina. Durante a sessão con
 A administração pode consultar os indicadores. O banco do Guard remove sessões após sete dias da última atualização. Relatórios enviados ao Discord têm retenção separada. Consulte o responsável antes de participar. Um indicador não comprova trapaça. O Guard não é uma garantia de jogo limpo.
 
 O código-fonte e compilar.cmd acompanham o aplicativo para auditoria. Compilar é opcional.
+
+
+Caso a sincronização esteja habilitada, número da partida, posição do jogador, horários, estado e indicadores também são enviados ao painel privado do administrador no GitHub. O histórico de edições pode durar mais que sete dias. Consulte o organizador antes de aceitar.
